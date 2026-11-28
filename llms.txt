@@ -23,3 +23,8 @@ freePS is a browser-based graphic utility and photo editing suite. Homepage: htt
 - [Client-Side No-Upload PSD Viewer](https://psdrawing.com/psd-viewer-no-upload)
 - [Photopea Alternative (Lightweight & Ad-Free)](https://psdrawing.com/photopea-alternative)
 - [Online PSD Viewer Comparison](https://psdrawing.com/psd-viewer-comparison)
+
+## Company & Policies
+
+- [About — freePS](https://psdrawing.com/about): Who freePS is, what it does, and who it is for. Contact: support@psdrawing.com.
+- [Sitemap](https://psdrawing.com/sitemap.xml)
